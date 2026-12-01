@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dairoimoleayo390-code.github.io/oluwasegun-emmanuel/sitemap.xml
